@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>STONESTAMP</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>STONESTAMP</h1>
+
+    <p>Epigraphic Transliteration Prototype</p>
+
+    <textarea id="sourceText"
+        placeholder="Enter source-script text here..."></textarea>
+
+    <button id="convertButton">
+        Transliterate
+    </button>
+
+    <h2>Devanagari Output</h2>
+
+    <div id="output"></div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
